@@ -1,0 +1,303 @@
+GET http://localhost:5000/
+
+###
+POST http://localhost:5000/api/auth/sendOtp
+Content-Type: application/json
+
+{
+    "to":"+84336099317",
+    "text":"QWER12"
+}
+
+###
+POST http://localhost:5000/api/auth/login
+Content-Type: application/json
+
+{
+    "username":"superadmin",
+    "password":"123456789"
+}
+
+
+###
+GET http://localhost:5000/api/auth/roles
+
+###
+GET http://localhost:5000/api/auth/nametag
+
+###
+POST http://localhost:5000/api/auth/register
+Content-Type: application/json
+
+{
+    "username":"superadmin",
+    "password":"123456789",
+    "name":"Nguyễn Trung Kiên",
+    "email":"nguyentrungkiencnttltv@gmail.com",
+    "role_user":"R2",
+    "phone":"0336099317"
+}
+
+###
+POST http://localhost:5000/api/libary/createbooktopic
+Content-Type: application/json
+
+{
+    "nameTopic":"Sách tiểu thuyết"
+}
+
+###
+GET http://localhost:5000/api/auth/user 
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjb2RlVXNlciI6IkZIUE9DVlJSVVciLCJyb2xlX3VzZXIiOiJSMSIsImlhdCI6MTc1OTk3NTg5MCwiZXhwIjoxNzYwMDYyMjkwfQ.S3kf7P3xDstNZjshKnwiGalMp9tNES7L-wxtXKU5aPc
+
+###
+GET http://localhost:5000/api/auth/otps 
+
+###
+GET http://localhost:5000/api/auth/loginwebs
+
+###
+POST http://localhost:5000/api/auth/loginweb
+Content-Type: application/json
+
+{
+    "count":1
+}
+
+###
+GET http://localhost:5000/api/account/countuser
+
+###
+PUT http://localhost:5000/api/coin/update/FXCOQXHJPT
+Content-Type: application/json
+
+{
+    "coin":"2000"
+}
+
+###
+GET http://localhost:5000/api/account/hv
+
+###
+GET http://localhost:5000/api/account/ph
+
+###
+GET http://localhost:5000/api/account/gv
+
+###
+GET http://localhost:5000/api/account/onlines/OWVGDHNFSS
+
+###
+GET http://localhost:5000/api/account/onlineAllUser
+
+###
+POST http://localhost:5000/api/account/online
+Content-Type: application/json
+
+{
+    "codeUser":"OWVGDHNFSS"
+}
+
+###
+DELETE http://localhost:5000/api/account/accountdelete
+Content-Type: application/json
+
+{
+    "codeUser":"OEABQABXVY"
+}
+
+###
+GET http://localhost:5000/api/account/accounts
+
+###
+GET http://localhost:5000/api/account/oneaccount/HWRJMWCNQT
+
+
+###
+POST http://localhost:5000/api/account/changpassword
+Content-Type: application/json
+
+{
+   "codeUser":"",
+   "newPassword":""
+}
+
+###
+POST http://localhost:5000/api/account/editaccount
+Content-Type: application/json
+
+{
+    
+}
+
+###
+POST http://localhost:5000/api/account/vallage
+Content-Type: application/json
+
+{
+
+}
+
+###
+POST http://localhost:5000/api/account/commune
+Content-Type: application/json
+
+{
+
+}
+
+###
+POST http://localhost:5000/api/account/district
+Content-Type: application/json
+
+{
+
+}
+
+###
+POST http://localhost:5000/api/account/city
+Content-Type: application/json
+
+{
+
+}
+
+###
+POST http://localhost:5000/api/account/country
+Content-Type: application/json
+
+{
+
+}
+
+### 
+POST http://localhost:5000/api/account/phone
+Content-Type: application/json
+
+{
+
+}
+
+###
+POST http://localhost:5000/api/account/email
+Content-Type: application/json
+
+{
+
+}
+
+###
+GET http://localhost:5000/api/account/accounts
+
+###
+GET http://localhost:5000/api/account/countPH
+
+###
+GET http://localhost:5000/api/account/countuser
+
+###
+GET http://localhost:5000/api/libary/all
+
+###
+GET http://localhost:5000/api/libary/bookbrrows
+
+###
+GET http://localhost:5000/api/libary/topics
+
+
+###
+POST http://localhost:5000/api/libary/booktypestorage
+Content-Type: application/json
+
+{
+    "codeType":"MxRPs0xv",
+    "count":"120"
+}
+
+###
+GET http://localhost:5000/api/libary/oneBook/88Ii
+
+
+###
+POST http://localhost:5000/api/libary/create
+Content-Type: application/json
+
+{
+    "title":"Hom nay troi rat dep",
+    "author":"Nguyen Trung Kien",
+    "des":"Truyen lang kieu",
+    "image":"csdcdscds",
+    "codeType":"csmdlkcmdcd",
+    "codeTopic":"csdmcsldcd",
+    "publishouse":"Hoa sen",
+    "yearpublic":"2025",
+    "posStorage":"34",
+    "languge":"VIE",
+    "numberPage":"30"
+}
+
+### 
+post http://localhost:5000/api/libary/brrow
+
+###
+get http://localhost:5000/api/libary/oneType/123
+
+###
+get http://localhost:5000/api/libary/oneTopic/123
+
+###
+delete http://localhost:5000/api/libary/delete/
+
+###
+GET http://localhost:5000/api/post/all
+
+
+###
+GET http://localhost:5000/api/post/onNewtoUser/OAEUMUNCKT
+
+
+###
+GET http://localhost:5000/api/post/news
+
+###
+GET http://localhost:5000/api/post/all
+
+
+####
+GET http://localhost:5000/api/post/detail/TUWVUG
+
+
+###
+GET http://localhost:5000/api/classroom/classrooms
+
+###
+GET http://localhost:5000/api/classroom/count
+
+
+###
+GET http://localhost:5000/api/classroom/one/
+
+
+###
+GET http://localhost:5000/api/topicexams/getOneQuestion/AYPMHJWQXAGI
+
+###
+POST http://localhost:5000/api/classroom/create
+Content-Type: application/json
+
+{
+    "nameClass":"Doremon"
+}
+
+###
+GET http://localhost:5000/api/schedule/months
+
+###
+GET http://localhost:5000/api/schedule/years
+
+
+###
+GET http://localhost:5000/api/topicexams
+
+###
+DELETE http://localhost:5000/api/topicexams/delete/d4mwYAgj

@@ -1,0 +1,24 @@
+{
+  "development": {
+    "username": "uyitbm5azprjgq6s",
+    "password": "2v6dK8dPeV4TGWePHbTC",
+    "database": "bs9e2sobg5ipiu87yedr",
+    "host": "bs9e2sobg5ipiu87yedr-mysql.services.clever-cloud.com",
+    "dialect": "mysql",
+    "logging": false
+  },
+  "test": {
+    "username": "uyitbm5azprjgq6s",
+    "password": "2v6dK8dPeV4TGWePHbTC",
+    "database": "bs9e2sobg5ipiu87yedr",
+    "host": "bs9e2sobg5ipiu87yedr-mysql.services.clever-cloud.com",
+    "dialect": "mysql"
+  },
+  "production": {
+    "username": "uyitbm5azprjgq6s",
+    "password": "2v6dK8dPeV4TGWePHbTC",
+    "database": "bs9e2sobg5ipiu87yedr",
+    "host": "bs9e2sobg5ipiu87yedr-mysql.services.clever-cloud.com",
+    "dialect": "mysql"
+  }
+}

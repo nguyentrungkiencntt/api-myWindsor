@@ -1,0 +1,25 @@
+1. Create Data use in Table Role
+INSERT INTO roles (id,code,value) VALUES ("ROL1","R1","Admin");
+INSERT INTO roles (id,code,value) VALUES ("ROL2","R2","SuperAdmin");
+INSERT INTO roles (id,code,value) VALUES ("ROL3","R3","Teacher");
+INSERT INTO roles (id,code,value) VALUES ("ROL4","R4","Student");
+INSERT INTO roles (id,code,value) VALUES ("ROL5","R5","Parent");
+INSERT INTO roles (id,code,value) VALUES ("ROL6","R6","Tutor");
+INSERT INTO roles (id,code,value) VALUES ("ROL7","R7","Modirator");
+2. Create Data use in Table GradeMohts
+INSERT INTO grademonths (id,codeMonth,month) VALUES ("MOT1","1","1");
+INSERT INTO grademonths (id,codeMonth,month) VALUES ("MOT2","2","2");
+INSERT INTO grademonths (id,codeMonth,month) VALUES ("MOT3","3","3");
+INSERT INTO grademonths (id,codeMonth,month) VALUES ("MOT4","4","4");
+INSERT INTO grademonths (id,codeMonth,month) VALUES ("MOT5","5","5");
+INSERT INTO grademonths (id,codeMonth,month) VALUES ("MOT6","6","6");
+INSERT INTO grademonths (id,codeMonth,month) VALUES ("MOT7","7","7");
+INSERT INTO grademonths (id,codeMonth,month) VALUES ("MOT8","8","8");
+INSERT INTO grademonths (id,codeMonth,month) VALUES ("MOT9","9","9");
+INSERT INTO grademonths (id,codeMonth,month) VALUES ("MOT10","10","10");
+INSERT INTO grademonths (id,codeMonth,month) VALUES ("MOT11","11","11");
+INSERT INTO grademonths (id,codeMonth,month) VALUES ("MOT12","12","12");
+3. Create Data use in Table GradeYears
+INSERT INTO gradeyears (id,codeYear,year) VALUES ("YEAR1","2025","2025");
+INSERT INTO gradeyears (id,codeYear,year) VALUES ("YEAR2","2026","2026");
+INSERT INTO gradeyears (id,codeYear,year) VALUES ("YEAR3","2027","2027");
